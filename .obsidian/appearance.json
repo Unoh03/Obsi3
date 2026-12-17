@@ -6,5 +6,6 @@
   "nativeMenus": false,
   "enabledCssSnippets": [
     "modern-outline-korean-right"
-  ]
+  ],
+  "showRibbon": true
 }
